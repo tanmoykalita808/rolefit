@@ -1,0 +1,6 @@
+{
+  "name": "RoleFit",
+  "description": "Turn your career data and a target company URL into a tailored 1-page ATS resume and cold-outreach draft.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
